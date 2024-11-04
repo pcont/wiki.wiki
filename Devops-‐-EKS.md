@@ -44,3 +44,5 @@
 - **Continuous Improvement and Automation**: Encourages ongoing improvements to deployment processes, automation, and team documentation.
 
 This table highlights **DevOps-only tasks**, focusing on the application lifecycle in EKS. It avoids infrastructure provisioning and cluster/node management, which would be handled by the infra team. Let me know if you need any further adjustments!
+
+
